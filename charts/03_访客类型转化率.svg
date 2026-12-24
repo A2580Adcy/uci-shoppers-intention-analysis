@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="70" y="38" font-size="21" font-weight="bold" fill="#1A2233">不同访客类型的转化率对比</text>
+<text x="70" y="66" font-size="13" fill="#5A6478">回访访客占比约八成半，新访客转化率更高</text>
+<line x1="70" y1="370.0" x2="880" y2="370.0" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="374.0" font-size="11" text-anchor="end" fill="#6B7385">0%</text>
+<line x1="70" y1="301.2" x2="880" y2="301.2" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="305.2" font-size="11" text-anchor="end" fill="#6B7385">7%</text>
+<line x1="70" y1="232.5" x2="880" y2="232.5" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="236.5" font-size="11" text-anchor="end" fill="#6B7385">15%</text>
+<line x1="70" y1="163.8" x2="880" y2="163.8" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="167.8" font-size="11" text-anchor="end" fill="#6B7385">22%</text>
+<line x1="70" y1="95.0" x2="880" y2="95.0" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="99.0" font-size="11" text-anchor="end" fill="#6B7385">30%</text>
+<rect x="169.0" y="140.8" width="72.0" height="229.2" rx="4" fill="#7C5CFC"/>
+<text x="205.0" y="132.8" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">24.91%</text>
+<text x="205.0" y="410" font-size="13" text-anchor="middle" fill="#1A2233">新访客</text>
+<text x="205.0" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=1694</text>
+<rect x="439.0" y="196.9" width="72.0" height="173.1" rx="4" fill="#7C5CFC"/>
+<text x="475.0" y="188.9" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">18.82%</text>
+<text x="475.0" y="410" font-size="13" text-anchor="middle" fill="#1A2233">其他</text>
+<text x="475.0" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=85</text>
+<rect x="709.0" y="241.8" width="72.0" height="128.2" rx="4" fill="#7C5CFC"/>
+<text x="745.0" y="233.8" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">13.93%</text>
+<text x="745.0" y="410" font-size="13" text-anchor="middle" fill="#1A2233">回访访客</text>
+<text x="745.0" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=10551</text>
+</svg>

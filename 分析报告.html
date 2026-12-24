@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>电商用户购买意愿数据分析报告</title>
+<style>
+body{max-width:920px;margin:32px auto;padding:0 24px;font-family:'Microsoft YaHei',sans-serif;color:#1F2937;line-height:1.75}
+h1{font-size:26px;border-bottom:3px solid #2F6BFF;padding-bottom:10px}
+h2{font-size:19px;margin-top:30px;color:#1D4ED8}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #E5E7EB;padding:7px 10px;text-align:left}
+th{background:#F3F6FF}
+.box{background:#F0F5FF;border-left:4px solid #2F6BFF;padding:12px 18px;margin:16px 0}
+.warn{background:#FFFBEB;border-left:4px solid #F59E0B;padding:12px 18px;margin:16px 0}
+img{max-width:100%;border:1px solid #EEF0F4;border-radius:8px;margin:10px 0}
+</style></head><body>
+<h1>电商网站访客购买意愿数据分析报告</h1>
+<p>数据源：UCI Online Shoppers Purchasing Intention（公开数据集，CC BY 4.0）｜性质：个人公开数据分析项目</p>
+<div class="box"><b>一句话结论：</b>原始 12,330 次会话整体转化率 <b>15.47%</b>（成交 1,908 次）。
+新访客转化率（24.91%）高于回访访客（13.93%）；周末与工作日差异极小（17.4% vs 14.89%）。</div>
+<h2>1. 数据清洗与口径</h2>
+<table><tr><th>检查项</th><th>结果</th><th>处理</th></tr>
+<tr><td>规模</td><td>12,330 行 × 18 列（会话粒度）</td><td>主口径保留全部原始行</td></tr>
+<tr><td>缺失 / 负时长</td><td>0 个缺失单元格 / 0 行负时长</td><td>不做无依据插补</td></tr>
+<tr><td>完全重复行</td><td>125 行（去重后 12,205 行，转化率 15.63%）</td><td>双口径对照，结论一致</td></tr>
+<tr><td>布尔大小写</td><td>字段值为 'TRUE' / 'FALSE'</td><td>parse_bool() 显式解析并断言校验，防止写成 'True' 静默归零</td></tr></table>
+<h2>2. 月份维度</h2>
+<img src="charts/01_各月份转化率.svg" alt="各月份转化率">
+<table><tr><th>分组</th><th>会话数</th><th>成交数</th><th>转化率</th><th>占比</th></tr><tr><td>2月</td><td>184</td><td>3</td><td><b>1.63%</b></td><td>1.49%</td></tr><tr><td>3月</td><td>1,907</td><td>192</td><td><b>10.07%</b></td><td>15.47%</td></tr><tr><td>5月</td><td>3,364</td><td>365</td><td><b>10.85%</b></td><td>27.28%</td></tr><tr><td>6月</td><td>288</td><td>29</td><td><b>10.07%</b></td><td>2.34%</td></tr><tr><td>7月</td><td>432</td><td>66</td><td><b>15.28%</b></td><td>3.5%</td></tr><tr><td>8月</td><td>433</td><td>76</td><td><b>17.55%</b></td><td>3.51%</td></tr><tr><td>9月</td><td>448</td><td>86</td><td><b>19.2%</b></td><td>3.63%</td></tr><tr><td>10月</td><td>549</td><td>115</td><td><b>20.95%</b></td><td>4.45%</td></tr><tr><td>11月</td><td>2,998</td><td>760</td><td><b>25.35%</b></td><td>24.31%</td></tr><tr><td>12月</td><td>1,727</td><td>216</td><td><b>12.51%</b></td><td>14.01%</td></tr></table>
+<h2>3. PageValues 结构观察（注意非因果）</h2>
+<div class="warn">PageValues &gt; 0 的会话中 1538/2730 次最终成交，说明它与交易结果存在口径耦合；只作结构观察，不当作投放前预测指标。</div>
+<img src="charts/02_页面价值区间转化率.svg" alt="PageValues 转化率">
+<table><tr><th>分组</th><th>会话数</th><th>成交数</th><th>转化率</th><th>占比</th></tr><tr><td>0（无页面价值）</td><td>9,600</td><td>370</td><td><b>3.85%</b></td><td>77.86%</td></tr><tr><td>(0, 5]</td><td>458</td><td>162</td><td><b>35.37%</b></td><td>3.71%</td></tr><tr><td>(5, 15]</td><td>822</td><td>372</td><td><b>45.26%</b></td><td>6.67%</td></tr><tr><td>(15, 50]</td><td>1,042</td><td>673</td><td><b>64.59%</b></td><td>8.45%</td></tr><tr><td>>50</td><td>408</td><td>331</td><td><b>81.13%</b></td><td>3.31%</td></tr></table>
+<h2>4. 访客类型对比</h2>
+<img src="charts/03_访客类型转化率.svg" alt="访客类型转化率">
+<table><tr><th>分组</th><th>会话数</th><th>成交数</th><th>转化率</th><th>占比</th></tr><tr><td>新访客</td><td>1,694</td><td>422</td><td><b>24.91%</b></td><td>13.74%</td></tr><tr><td>其他</td><td>85</td><td>16</td><td><b>18.82%</b></td><td>0.69%</td></tr><tr><td>回访访客</td><td>10,551</td><td>1,470</td><td><b>13.93%</b></td><td>85.57%</td></tr></table>
+<h2>5. 周末与跳出率</h2>
+<table><tr><th>分组</th><th>会话数</th><th>成交数</th><th>转化率</th><th>占比</th></tr><tr><td>工作日</td><td>9,462</td><td>1,409</td><td><b>14.89%</b></td><td>76.74%</td></tr><tr><td>周末</td><td>2,868</td><td>499</td><td><b>17.4%</b></td><td>23.26%</td></tr></table>
+<table><tr><th>分组</th><th>会话数</th><th>成交数</th><th>转化率</th><th>占比</th></tr><tr><td>0</td><td>5,518</td><td>1,036</td><td><b>18.77%</b></td><td>44.75%</td></tr><tr><td>(0, 0.05]</td><td>5,496</td><td>855</td><td><b>15.56%</b></td><td>44.57%</td></tr><tr><td>(0.05, 0.2]</td><td>1,316</td><td>17</td><td><b>1.29%</b></td><td>10.67%</td></tr></table>
+<h2>6. 复现方法</h2>
+<p>在本目录执行 <code>py analyze.py</code>，几秒后自动刷新 results/、charts/ 与本报告，无需安装任何第三方库。</p>
+</body></html>

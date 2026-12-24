@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%%" height="100%%" fill="#FFFFFF"/>
+<text x="70" y="38" font-size="21" font-weight="bold" fill="#1A2233">各月份访问会话转化率</text>
+<text x="70" y="66" font-size="13" fill="#5A6478">柱顶为转化率，柱底 n 为该月会话数（主口径 n=12,330）</text>
+<line x1="70" y1="370.0" x2="880" y2="370.0" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="374.0" font-size="11" text-anchor="end" fill="#6B7385">0%</text>
+<line x1="70" y1="301.2" x2="880" y2="301.2" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="305.2" font-size="11" text-anchor="end" fill="#6B7385">8%</text>
+<line x1="70" y1="232.5" x2="880" y2="232.5" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="236.5" font-size="11" text-anchor="end" fill="#6B7385">15%</text>
+<line x1="70" y1="163.8" x2="880" y2="163.8" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="167.8" font-size="11" text-anchor="end" fill="#6B7385">23%</text>
+<line x1="70" y1="95.0" x2="880" y2="95.0" stroke="#E6EAF2" stroke-width="1"/>
+<text x="60" y="99.0" font-size="11" text-anchor="end" fill="#6B7385">30%</text>
+<rect x="87.8" y="355.3" width="45.4" height="14.7" rx="4" fill="#2F6BFF"/>
+<text x="110.5" y="347.3" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">1.63%</text>
+<text x="110.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">2月</text>
+<text x="110.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=184</text>
+<rect x="168.8" y="279.0" width="45.4" height="91.0" rx="4" fill="#2F6BFF"/>
+<text x="191.5" y="271.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">10.07%</text>
+<text x="191.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">3月</text>
+<text x="191.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=1907</text>
+<rect x="249.8" y="271.9" width="45.4" height="98.1" rx="4" fill="#2F6BFF"/>
+<text x="272.5" y="263.9" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">10.85%</text>
+<text x="272.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">5月</text>
+<text x="272.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=3364</text>
+<rect x="330.8" y="279.0" width="45.4" height="91.0" rx="4" fill="#2F6BFF"/>
+<text x="353.5" y="271.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">10.07%</text>
+<text x="353.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">6月</text>
+<text x="353.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=288</text>
+<rect x="411.8" y="231.9" width="45.4" height="138.1" rx="4" fill="#2F6BFF"/>
+<text x="434.5" y="223.9" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">15.28%</text>
+<text x="434.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">7月</text>
+<text x="434.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=432</text>
+<rect x="492.8" y="211.3" width="45.4" height="158.7" rx="4" fill="#2F6BFF"/>
+<text x="515.5" y="203.3" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">17.55%</text>
+<text x="515.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">8月</text>
+<text x="515.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=433</text>
+<rect x="573.8" y="196.4" width="45.4" height="173.6" rx="4" fill="#2F6BFF"/>
+<text x="596.5" y="188.4" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">19.20%</text>
+<text x="596.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">9月</text>
+<text x="596.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=448</text>
+<rect x="654.8" y="180.6" width="45.4" height="189.4" rx="4" fill="#2F6BFF"/>
+<text x="677.5" y="172.6" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">20.95%</text>
+<text x="677.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">10月</text>
+<text x="677.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=549</text>
+<rect x="735.8" y="140.8" width="45.4" height="229.2" rx="4" fill="#2F6BFF"/>
+<text x="758.5" y="132.8" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">25.35%</text>
+<text x="758.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">11月</text>
+<text x="758.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=2998</text>
+<rect x="816.8" y="256.9" width="45.4" height="113.1" rx="4" fill="#2F6BFF"/>
+<text x="839.5" y="248.9" font-size="13" font-weight="bold" text-anchor="middle" fill="#1A2233">12.51%</text>
+<text x="839.5" y="410" font-size="13" text-anchor="middle" fill="#1A2233">12月</text>
+<text x="839.5" y="432" font-size="11" text-anchor="middle" fill="#6B7385">n=1727</text>
+</svg>

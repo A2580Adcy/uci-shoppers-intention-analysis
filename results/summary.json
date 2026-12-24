@@ -1,0 +1,333 @@
+{
+  "total_raw": 12330,
+  "total_rev": 1908,
+  "overall_cvr": 15.47,
+  "missing_cells": 0,
+  "neg_duration_rows": 0,
+  "dup_count": 125,
+  "dedup_rows": 12205,
+  "dedup_rev": 1908,
+  "dedup_cvr": 15.63,
+  "median_product_duration_sec": 598.94,
+  "pv_pos_count": 2730,
+  "pv_pos_rev": 1538,
+  "rev_with_pv0": 370,
+  "by_month": [
+    {
+      "key": "Feb",
+      "label": "2月",
+      "sessions": 184,
+      "orders": 3,
+      "cvr_pct": 1.63,
+      "share_pct": 1.49
+    },
+    {
+      "key": "Mar",
+      "label": "3月",
+      "sessions": 1907,
+      "orders": 192,
+      "cvr_pct": 10.07,
+      "share_pct": 15.47
+    },
+    {
+      "key": "May",
+      "label": "5月",
+      "sessions": 3364,
+      "orders": 365,
+      "cvr_pct": 10.85,
+      "share_pct": 27.28
+    },
+    {
+      "key": "June",
+      "label": "6月",
+      "sessions": 288,
+      "orders": 29,
+      "cvr_pct": 10.07,
+      "share_pct": 2.34
+    },
+    {
+      "key": "Jul",
+      "label": "7月",
+      "sessions": 432,
+      "orders": 66,
+      "cvr_pct": 15.28,
+      "share_pct": 3.5
+    },
+    {
+      "key": "Aug",
+      "label": "8月",
+      "sessions": 433,
+      "orders": 76,
+      "cvr_pct": 17.55,
+      "share_pct": 3.51
+    },
+    {
+      "key": "Sep",
+      "label": "9月",
+      "sessions": 448,
+      "orders": 86,
+      "cvr_pct": 19.2,
+      "share_pct": 3.63
+    },
+    {
+      "key": "Oct",
+      "label": "10月",
+      "sessions": 549,
+      "orders": 115,
+      "cvr_pct": 20.95,
+      "share_pct": 4.45
+    },
+    {
+      "key": "Nov",
+      "label": "11月",
+      "sessions": 2998,
+      "orders": 760,
+      "cvr_pct": 25.35,
+      "share_pct": 24.31
+    },
+    {
+      "key": "Dec",
+      "label": "12月",
+      "sessions": 1727,
+      "orders": 216,
+      "cvr_pct": 12.51,
+      "share_pct": 14.01
+    }
+  ],
+  "by_visitor": [
+    {
+      "key": "New_Visitor",
+      "label": "新访客",
+      "sessions": 1694,
+      "orders": 422,
+      "cvr_pct": 24.91,
+      "share_pct": 13.74
+    },
+    {
+      "key": "Other",
+      "label": "其他",
+      "sessions": 85,
+      "orders": 16,
+      "cvr_pct": 18.82,
+      "share_pct": 0.69
+    },
+    {
+      "key": "Returning_Visitor",
+      "label": "回访访客",
+      "sessions": 10551,
+      "orders": 1470,
+      "cvr_pct": 13.93,
+      "share_pct": 85.57
+    }
+  ],
+  "by_weekend": [
+    {
+      "key": false,
+      "label": "工作日",
+      "sessions": 9462,
+      "orders": 1409,
+      "cvr_pct": 14.89,
+      "share_pct": 76.74
+    },
+    {
+      "key": true,
+      "label": "周末",
+      "sessions": 2868,
+      "orders": 499,
+      "cvr_pct": 17.4,
+      "share_pct": 23.26
+    }
+  ],
+  "by_traffic_top": [
+    {
+      "key": 1,
+      "label": "1",
+      "sessions": 2451,
+      "orders": 262,
+      "cvr_pct": 10.69,
+      "share_pct": 19.88
+    },
+    {
+      "key": 2,
+      "label": "2",
+      "sessions": 3913,
+      "orders": 847,
+      "cvr_pct": 21.65,
+      "share_pct": 31.74
+    },
+    {
+      "key": 3,
+      "label": "3",
+      "sessions": 2052,
+      "orders": 180,
+      "cvr_pct": 8.77,
+      "share_pct": 16.64
+    },
+    {
+      "key": 4,
+      "label": "4",
+      "sessions": 1069,
+      "orders": 165,
+      "cvr_pct": 15.43,
+      "share_pct": 8.67
+    },
+    {
+      "key": 5,
+      "label": "5",
+      "sessions": 260,
+      "orders": 56,
+      "cvr_pct": 21.54,
+      "share_pct": 2.11
+    }
+  ],
+  "by_pv": [
+    {
+      "key": "0（无页面价值）",
+      "label": "0（无页面价值）",
+      "sessions": 9600,
+      "orders": 370,
+      "cvr_pct": 3.85,
+      "share_pct": 77.86
+    },
+    {
+      "key": "(0, 5]",
+      "label": "(0, 5]",
+      "sessions": 458,
+      "orders": 162,
+      "cvr_pct": 35.37,
+      "share_pct": 3.71
+    },
+    {
+      "key": "(5, 15]",
+      "label": "(5, 15]",
+      "sessions": 822,
+      "orders": 372,
+      "cvr_pct": 45.26,
+      "share_pct": 6.67
+    },
+    {
+      "key": "(15, 50]",
+      "label": "(15, 50]",
+      "sessions": 1042,
+      "orders": 673,
+      "cvr_pct": 64.59,
+      "share_pct": 8.45
+    },
+    {
+      "key": ">50",
+      "label": ">50",
+      "sessions": 408,
+      "orders": 331,
+      "cvr_pct": 81.13,
+      "share_pct": 3.31
+    }
+  ],
+  "by_br": [
+    {
+      "key": "0",
+      "label": "0",
+      "sessions": 5518,
+      "orders": 1036,
+      "cvr_pct": 18.77,
+      "share_pct": 44.75
+    },
+    {
+      "key": "(0, 0.05]",
+      "label": "(0, 0.05]",
+      "sessions": 5496,
+      "orders": 855,
+      "cvr_pct": 15.56,
+      "share_pct": 44.57
+    },
+    {
+      "key": "(0.05, 0.2]",
+      "label": "(0.05, 0.2]",
+      "sessions": 1316,
+      "orders": 17,
+      "cvr_pct": 1.29,
+      "share_pct": 10.67
+    }
+  ],
+  "dedup_month": [
+    {
+      "key": "Feb",
+      "label": "2月",
+      "sessions": 181,
+      "orders": 3,
+      "cvr_pct": 1.66,
+      "share_pct": 1.48
+    },
+    {
+      "key": "Mar",
+      "label": "3月",
+      "sessions": 1860,
+      "orders": 192,
+      "cvr_pct": 10.32,
+      "share_pct": 15.24
+    },
+    {
+      "key": "May",
+      "label": "5月",
+      "sessions": 3329,
+      "orders": 365,
+      "cvr_pct": 10.96,
+      "share_pct": 27.28
+    },
+    {
+      "key": "June",
+      "label": "6月",
+      "sessions": 285,
+      "orders": 29,
+      "cvr_pct": 10.18,
+      "share_pct": 2.34
+    },
+    {
+      "key": "Jul",
+      "label": "7月",
+      "sessions": 432,
+      "orders": 66,
+      "cvr_pct": 15.28,
+      "share_pct": 3.54
+    },
+    {
+      "key": "Aug",
+      "label": "8月",
+      "sessions": 433,
+      "orders": 76,
+      "cvr_pct": 17.55,
+      "share_pct": 3.55
+    },
+    {
+      "key": "Sep",
+      "label": "9月",
+      "sessions": 448,
+      "orders": 86,
+      "cvr_pct": 19.2,
+      "share_pct": 3.67
+    },
+    {
+      "key": "Oct",
+      "label": "10月",
+      "sessions": 549,
+      "orders": 115,
+      "cvr_pct": 20.95,
+      "share_pct": 4.5
+    },
+    {
+      "key": "Nov",
+      "label": "11月",
+      "sessions": 2982,
+      "orders": 760,
+      "cvr_pct": 25.49,
+      "share_pct": 24.43
+    },
+    {
+      "key": "Dec",
+      "label": "12月",
+      "sessions": 1706,
+      "orders": 216,
+      "cvr_pct": 12.66,
+      "share_pct": 13.98
+    }
+  ]
+}
